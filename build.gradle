@@ -28,6 +28,7 @@ sourceSets.main.resources {
 
 repositories {
     maven { url 'https://repo.bluecolored.de/releases' }
+    maven { url = 'https://modmaven.dev/' ; content { includeGroup 'mekanism' } }
 }
 
 base {
@@ -115,6 +116,8 @@ configurations {
 dependencies {
     // BlueMap 本体が実行時に API を提供する
     compileOnly 'de.bluecolored:bluemap-api:2.7.7'
+    // アンカー付きマイナー・テレポーターの判定に使う
+    compileOnly "mekanism:Mekanism:${mekanism_version}"
 
     // Example optional mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime

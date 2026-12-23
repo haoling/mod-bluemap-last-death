@@ -66,6 +66,7 @@ public class LastDeathMod {
     private volatile BlueMapAPI api;
 
     public LastDeathMod() {
+        new AnchorMarkers();
         NeoForge.EVENT_BUS.addListener(ServerStartedEvent.class, this::onServerStarted);
         NeoForge.EVENT_BUS.addListener(ServerStoppingEvent.class, e -> server = null);
         NeoForge.EVENT_BUS.addListener(LivingDeathEvent.class, this::onDeath);
