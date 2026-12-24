@@ -30,3 +30,10 @@ type="required"
 versionRange="[0,)"
 ordering="AFTER"
 side="SERVER"
+
+[[dependencies.${mod_id}]]
+modId="mekanism"
+type="required"
+versionRange="[10.7,)"
+ordering="AFTER"
+side="SERVER"
